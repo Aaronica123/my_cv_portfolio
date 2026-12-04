@@ -7,7 +7,8 @@ services:
       - "3002:3000"
     expose:
       - "3000"
-    
+    networks:
+      - "cvnetwork"
   nginxcont:
     build: 
       context: .
@@ -17,4 +18,10 @@ services:
     ports:
       - "8001:80"
     depends_on:
-      - covcont
+      - cvcont
+    networks:
+      - "cvnetwork"
+networks:
+  cvnetwork:
+    driver: "bridge"
+
