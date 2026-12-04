@@ -1,0 +1,26 @@
+.visual{position:relative;min-height:450px;display:grid;place-items:center}
+.orbit{position:absolute;width:min(420px,100%);aspect-ratio:1;border:1px solid #c6f36b38;border-radius:50%;animation:spin 28s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #6be3d228;border-radius:50%;inset:35px}
+.orbit:after{inset:75px;border-color:#ff9c6830}
+.core{position:relative;width:270px;height:270px;border-radius:28px;background:linear-gradient(145deg,#1c2b32,#0e151b);border:1px solid #ffffff20;box-shadow:0 30px 100px #0009;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-5deg)}
+.symbol{font-size:5.8rem;line-height:1;color:var(--lime);font-weight:800;letter-spacing:-.1em}
+.core small{font: .65rem var(--mono);letter-spacing:.14em;color:var(--muted);margin-top:18px}
+.float{position:absolute;background:#111b22;border:1px solid var(--line);padding:12px 15px;border-radius:9px;font: .7rem var(--mono);box-shadow:0 12px 30px #0006}
+.float b{color:var(--lime);font-weight:500}
+.f1{top:40px;right:0}
+.f2{bottom:45px;left:0}
+.f3{top:48%;right:-8px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime);margin-right:8px;box-shadow:0 0 12px var(--lime)}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@media(max-width:800px){.visual{min-height:390px}}
+@media(max-width:560px){
+  .visual{min-height:330px}
+  .core{width:210px;height:210px}
+  .symbol{font-size:4.5rem}
+  .orbit{width:300px}
+  .f1{top:15px}
+  .f2{bottom:15px}
+  .f3{right:-2px}
+}

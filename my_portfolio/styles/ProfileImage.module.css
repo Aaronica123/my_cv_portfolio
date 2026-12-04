@@ -1,0 +1,41 @@
+.profile {
+  display: flex;
+  justify-content: center;
+  padding: 56px 0 24px;
+}
+
+.frame {
+  position: relative;
+  width: clamp(220px, 30vw, 340px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--line);
+  box-shadow:
+    0 0 0 8px #c6f36b12,
+    0 0 0 16px #c6f36b06,
+    0 24px 70px #00000066;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.frame:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 0 0 8px #c6f36b20,
+    0 0 0 16px #c6f36b10,
+    0 30px 80px #00000080;
+}
+
+.image {
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (max-width: 800px) {
+  .profile { padding: 40px 0 16px; }
+}
+
+@media (max-width: 560px) {
+  .profile { padding: 32px 0 8px; }
+  .frame { width: 200px; }
+}

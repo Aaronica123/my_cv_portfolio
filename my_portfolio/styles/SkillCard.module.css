@@ -1,0 +1,6 @@
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:22px}
+.icon{font-size:1.4rem;color:var(--lime)}
+.card h3{font-size:.95rem;margin:12px 0 8px}
+.card p{font-size:.78rem;color:var(--muted);margin:0;line-height:1.8}
+
+@media(max-width:560px){.card{padding:17px}}

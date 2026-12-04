@@ -1,0 +1,8 @@
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:27px;position:relative}
+.date{font: .68rem var(--mono);color:var(--lime);text-transform:uppercase}
+.card h3{font-size:1.1rem;margin:10px 0 4px}
+.place{font-size:.82rem;color:var(--cyan)}
+.card p{color:var(--muted);font-size:.84rem;line-height:1.85}
+
+@media(max-width:560px){.grid{grid-template-columns:1fr}}

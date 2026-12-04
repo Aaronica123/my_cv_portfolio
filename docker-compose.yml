@@ -1,0 +1,20 @@
+services:
+  cvcont:
+    build:  
+      context: ./my_portfolio
+      dockerfile: Dockerfile 
+    ports:
+      - "3002:3000"
+    expose:
+      - "3000"
+    
+  nginxcont:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    expose:
+      - "80"
+    ports:
+      - "8001:80"
+    depends_on:
+      - covcont

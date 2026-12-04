@@ -1,0 +1,9 @@
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}
+.kicker{font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.head h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.06em;line-height:1.05;margin:12px 0 0}
+.head p{max-width:390px;color:var(--muted);font-size:.9rem;margin:0}
+
+@media(max-width:800px){
+  .head{display:block}
+  .head p{margin-top:15px}
+}

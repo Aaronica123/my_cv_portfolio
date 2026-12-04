@@ -1,0 +1,14 @@
+.project{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:0;overflow:hidden;transition:.25s}
+.project:hover{transform:translateY(-5px);border-color:#c6f36b80}
+.top{height:190px;padding:24px;display:flex;align-items:center;justify-content:space-between;background:radial-gradient(circle at 75% 40%,#263d3a,#111c23 65%);position:relative;overflow:hidden}
+.top:after{content:"";position:absolute;width:180px;height:180px;border:1px solid #c6f36b50;border-radius:50%;right:30px;top:5px;box-shadow:0 0 0 18px #c6f36b0a,0 0 0 38px #c6f36b08}
+.num{font: .7rem var(--mono);color:var(--lime);z-index:1}
+.glyph{font-size:4rem;z-index:1;color:#e9f6e5;text-shadow:0 0 30px #c6f36b55}
+.body{padding:25px}
+.meta{font: .65rem var(--mono);color:var(--lime);letter-spacing:.08em;text-transform:uppercase}
+.body h3{font-size:1.35rem;letter-spacing:-.04em;margin:9px 0}
+.body p{font-size:.85rem;color:var(--muted);line-height:1.8}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:18px}
+.tag{border:1px solid #34434a;color:#b9c7c3;border-radius:4px;padding:5px 8px;font: .62rem var(--mono)}
+
+@media(max-width:560px){.top{height:160px}}

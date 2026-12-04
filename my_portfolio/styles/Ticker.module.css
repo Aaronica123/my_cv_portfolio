@@ -1,0 +1,2 @@
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:17px 0;color:#819398;font: .7rem var(--mono);letter-spacing:.12em;white-space:nowrap}
+.ticker div{display:flex;justify-content:space-around;gap:35px}
