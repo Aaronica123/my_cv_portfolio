@@ -13,7 +13,7 @@ export default function Hero() {
           <span className="accent">Play to win.</span>
         </h1>
         <p className={styles.lead}>
-          Im Aaron Mutua — a developer who enjoys turning complex problems into useful, dependable software. I bring the same mindset to code that I bring to the court, the chessboard and the game: think ahead, stay curious, execute well.
+          
         </p>
         <div className={styles.actions}>
           <a className={`${styles.btn} ${styles.primary}`} href="#work">Explore my work <span>↘</span></a>
